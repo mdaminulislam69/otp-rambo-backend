@@ -25,7 +25,7 @@ import os
 # Configuration (Token & Owner ID)
 # ==========================================
 
-TOKEN = "8667783108:AAFlEgfUkT-lUde1RbTIa2n-sSVs7tBbDwU"
+TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
